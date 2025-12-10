@@ -15,8 +15,7 @@ public class PayPal extends MetodoPago {
             System.out.println("Pago realizado con PayPal.");
             System.out.println("Monto: " + monto);
             System.out.println("Comisión (2%): " + comision);
-            System.out.println("Total descontado: " + totalPagar);
-            System.out.println("Saldo restante: " + saldoDisponible);
+
         } else {
             System.out.println("Saldo insuficiente para realizar el pago con PayPal.");
         }

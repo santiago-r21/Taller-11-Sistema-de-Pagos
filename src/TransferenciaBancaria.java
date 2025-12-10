@@ -15,10 +15,7 @@ public class TransferenciaBancaria extends MetodoPago {
 
             System.out.println("Pago hecho por Transferencia Bancaria.");
             System.out.println("Monto: " + monto);
-            System.out.println("Comisión: $" + comision);
-            System.out.println("Total descontado: $" + totalPagar);
-            System.out.println("Saldo restante: " + saldoDisponible);
-
+            System.out.println("Comisión: " + comision);
         } else {
             System.out.println("Saldo insuficiente para realizar la transferencia.");
         }
